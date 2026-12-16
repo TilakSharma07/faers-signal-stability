@@ -1,0 +1,22 @@
+{
+  "years": "2016-2025",
+  "drugs": 12,
+  "analysed_rows": 34072,
+  "pairs_all_years": 1748,
+  "pairs_ever_signal": 1487,
+  "pairs_flipped": 983,
+  "pct_flipped": 66.1,
+  "median_fold_range": 2.94,
+  "flip_pct_amin3": 63.9,
+  "n_amin3": 1398,
+  "median_fold_amin3": 2.77,
+  "flip_pct_amin10": 58.6,
+  "n_amin10": 1162,
+  "median_fold_amin10": 2.47,
+  "flip_pct_amin30": 52.7,
+  "n_amin30": 903,
+  "median_fold_amin30": 2.24,
+  "flip_pct_amin100": 35.9,
+  "n_amin100": 434,
+  "median_fold_amin100": 2.1
+}
